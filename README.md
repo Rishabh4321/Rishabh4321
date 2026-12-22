@@ -1,6 +1,8 @@
 # Hi, I'm Rishabh Srivastava 👋
 
-Backend + frontend engineer from India — **Python · FastAPI · TypeScript · Angular** — now deep into **agentic AI workflows and MCP tooling**. I ship verified, evidence-based open-source contributions: every fix is reproduced and tested before the PR goes out.
+Full-stack developer from India. I ship verified, evidence-based open-source
+contributions — every fix is reproduced and tested locally before the PR goes
+out. Currently exploring agentic AI workflows end to end.
 
 ## 🚀 Featured projects
 
@@ -29,5 +31,5 @@ python-docx (Quickstart deprecated-lookup fixes, ElementProxy API docs, lxml bum
 
 ## 📫 Elsewhere
 
-- FastAPI + Angular in the day job; agentic multi-agent workflows for fun
+- Full-stack work in the day job; agentic multi-agent workflows for fun
 - Hindi speaker — happy to help with Hindi OSS documentation

@@ -1,25 +1,32 @@
 # Hi, I'm Rishabh Srivastava 👋
 
-Full-stack developer from India. I design and ship complete systems end to end
-— microservices and APIs, the data flowing through them, and the interfaces
-people actually use. One rule for everything I publish: reproduced and tested
-locally before it goes out.
+I build systems the way I take my coffee — strong at the core, shipped hot,
+and no bitter aftertaste for whoever maintains them later. ☕
 
-Currently deep into agentic AI — designing and running multi-agent workflows
-end to end.
+Full-stack developer from India: microservices and APIs, the data flowing
+through them, and the interfaces people actually use. Lately I've been
+teaching agents to build alongside me — multi-agent workflows where every
+step is verified before it counts.
 
-## 🚀 Featured projects
+My one rule for anything I publish: **reproduced and tested locally first.**
+No exceptions, no vibes.
 
-- 🔌 **[oss-relay](https://github.com/Rishabh4321/oss-relay)** — contribute to GitHub from locked-down corporate networks: fork, branch, commit and open PRs entirely through the REST API, no git protocol needed. Born from a real locked-network setup and used to land actual PRs.
-- 🗺️ **[are-prs-welcome](https://github.com/Rishabh4321/are-prs-welcome)** — a live-verified, dated map of which major OSS repos accept outside pull requests, plus their AI-contribution policies. Check before investing hours into a PR that cannot be opened.
+## ☕ Freshly shipped
+
+- 🔌 **[oss-relay](https://github.com/Rishabh4321/oss-relay)** — contribute to GitHub from locked-down corporate networks: fork, branch, commit and open PRs entirely through the REST API, no git protocol needed. Born on a laptop where git is blocked, used to land real PRs.
+- 🗺️ **[are-prs-welcome](https://github.com/Rishabh4321/are-prs-welcome)** — a live-verified map of which major OSS repos accept outside pull requests, and their AI policies. Check it before investing hours in a PR that can never be opened.
 
 [![Are PRs Welcome?](https://img.shields.io/endpoint?url=https://cdn.jsdelivr.net/gh/Rishabh4321/are-prs-welcome%40main/status.json)](https://github.com/Rishabh4321/are-prs-welcome)
 
-## 🌱 Recent contributions
+## 🌱 Open source, one commit at a time
 
-python-docx (Quickstart deprecated-lookup fixes, ElementProxy API docs, lxml bump) · python-pptx (install docs) · Sphinx (html_context docs) · jinja (operator-precedence docs, prepared) · starlette (route-matching convertor fix, prepared) — all reproduced and tested locally before submission.
+python-docx (Quickstart deprecated-lookup fixes, ElementProxy API docs, lxml bump) ·
+python-pptx (install docs) · Sphinx (html_context docs) ·
+jinja (operator-precedence docs, prepared) ·
+starlette (route-matching convertor fix, prepared) —
+each one reproduced, tested, then submitted.
 
-## 📫 Elsewhere
+## 📫 Say hi
 
-- Distributed systems and microservices in the day job; agentic multi-agent workflows for fun
-- Hindi speaker — happy to help with Hindi OSS documentation
+- Day job: distributed systems and microservices. After hours: agents that mostly behave.
+- Hindi speaker — चाहो तो हिंदी में भी बात कर लें।

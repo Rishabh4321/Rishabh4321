@@ -29,4 +29,3 @@ each one reproduced, tested, then submitted.
 ## 📫 Say hi
 
 - Day job: distributed systems and microservices. After hours: agents that mostly behave.
-- Hindi speaker — चाहो तो हिंदी में भी बात कर लें।

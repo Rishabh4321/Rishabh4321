@@ -15,12 +15,6 @@ end to end.
 
 [![Are PRs Welcome?](https://img.shields.io/endpoint?url=https://cdn.jsdelivr.net/gh/Rishabh4321/are-prs-welcome%40main/status.json)](https://github.com/Rishabh4321/are-prs-welcome)
 
-## 📊 GitHub stats
-
-<img src="https://github-readme-stats.vercel.app/api?username=Rishabh4321&show_icons=true&hide_border=true" alt="GitHub stats" height="165">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rishabh4321&layout=compact&hide_border=true" alt="Top languages" height="165">
-<img src="https://streak-stats.demolab.com?user=Rishabh4321&hide_border=true" alt="GitHub streak" height="165">
-
 ## 🌱 Recent contributions
 
 python-docx (Quickstart deprecated-lookup fixes, ElementProxy API docs, lxml bump) · python-pptx (install docs) · Sphinx (html_context docs) · jinja (operator-precedence docs, prepared) · starlette (route-matching convertor fix, prepared) — all reproduced and tested locally before submission.
